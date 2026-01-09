@@ -1,0 +1,19 @@
+Metric,Rigid_no_scale,Similarity_with_scale
+Count,1728.000,1728.000
+MPJPE (px),16.961,16.977
+MSE (px^2),456.958,456.279
+RMSE (px),21.377,21.361
+Median (px),13.207,13.516
+25th Percentile (px),8.579,8.531
+75th Percentile (px),20.835,21.117
+Max (px),105.243,105.509
+Min (px),0.301,0.308
+
+--- NORMALIZED (bbox diagonal) ---,,
+MPJPE (norm),0.013,0.013
+RMSE (norm),0.017,0.017
+Median (norm),0.010,0.011
+25th Percentile (norm),0.007,0.007
+75th Percentile (norm),0.016,0.017
+Min (norm),0.000,0.000
+Max (norm),0.083,0.083

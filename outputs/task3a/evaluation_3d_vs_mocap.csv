@@ -1,0 +1,8 @@
+Metric,Rigid (no scale),Similarity (with scale)
+MPJPE,0.229,0.135
+RMSE,0.251,0.153
+Median,0.198,0.124
+25th Percentile,0.150,0.090
+75th Percentile,0.309,0.156
+Minimum,0.061,0.026
+Maximum,0.671,0.520

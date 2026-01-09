@@ -1,0 +1,11 @@
+Metric,Value,Unit
+MPJPE Mean,9.2537,pixels
+MPJPE Std,1.3182,pixels
+MPJPE Min,6.2059,pixels
+MPJPE Max,11.6274,pixels
+MSE Mean,113.5275,pixels²
+MSE Std,26.2867,pixels²
+
+Camera,MPJPE Mean,MSE Mean,Num Samples
+camera_2,8.7821,101.8366,48
+camera_8,9.7253,125.2184,48

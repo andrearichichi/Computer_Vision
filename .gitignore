@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+
+# Temporary files
+tmp_skel_frames/
+tmp_comparison_frames/
+*.mp4
+rectified_videos/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
