@@ -190,7 +190,7 @@ Outputs:
 
 ### Camera Calibration
 
-- **Method**: Zhang's calibration with checkerboard
+- **Method**: Zhang's calibration
 - **Intrinsics**: Camera matrix K (3×3), distortion coefficients (5 params)
 - **Extrinsics**: Rotation and translation vectors
 
